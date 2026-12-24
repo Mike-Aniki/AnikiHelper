@@ -421,6 +421,22 @@ Packages:
       - Removed the custom SDL controller handling in favor of Playnite’s native controller input system.
       - Improved the handling of Aniki controller shortcuts while a game is running.
       - Added an option to display Aniki notifications above other applications, including while a game is running.
-      - Added a per-game exclusion list to individually disable the Aniki Splash Screen for selected games.
-      - Added a setting to define the maximum display duration of the game Splash Screen.
-      - Updated compatibility with the new Sound Packs created using the latest version of Aniki Pack Creator.
+  - Version: 2.1.0
+    RequiredApiVersion: 6.17.0
+    ReleaseDate: 2026-12-24
+    PackageUrl: https://github.com/Mike-Aniki/AnikiHelper/releases/download/v2.1.0/AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52_2_1_0.pext
+    Changelog:
+      - Made for Aniki ReMake 4.1.0. Please update both the theme and Aniki Helper they are designed to work together.
+      - Apps page with your own folders, a quick launch wheel, a file manager, notes and YouTube TV.
+      - Explore, gaming news, PC Game Pass and free games.
+      - Social page for Steam and DiscordBridge Plugin.
+      - Lock screen with widgets.
+      - Several profiles, with an optional PIN and child profiles.
+      - Built-in capture library, no screenshot add-on needed anymore.
+      - Built-in audio output switcher, AudioSwitcher is no longer needed.
+      - Discover, announcements and news about Aniki ReMake, directly in the theme.
+      - Redesigned in-game overlay.
+      - New Quick Access menu with four tabs.
+      - Community Packs now have likes, and support packs made with Aniki Pack Creator 3.
+      - New look for the Aniki Helper windows in Desktop mode.
+      - Various fixes and optimizations.
