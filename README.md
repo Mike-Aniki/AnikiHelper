@@ -1,7 +1,12 @@
 <div align="center">
 
-# ANIKI HELPER  
-![Made for Playnite Fullscreen Themes](https://img.shields.io/badge/Made%20for-Playnite%20Fullscreen%20Themes-A600FF?style=for-the-badge)
+<img width="512" height="122" alt="helper-logo-banner" src="https://github.com/user-attachments/assets/fb944e14-dbb5-45a9-81c9-c9cced38af79" />
+
+</div>
+
+<div align="center">
+  
+[Made for Playnite Fullscreen Themes](https://img.shields.io/badge/Made%20for-Playnite%20Fullscreen%20Themes-A600FF?style=for-the-badge)
 
 </div>
 
