@@ -447,3 +447,9 @@ Packages:
     Changelog:
       - Added a message when the Aniki ReMake theme is too old for this version, with a button to update it.
       - The setup assistant no longer opens with an older theme, where some pages were empty.
+  - Version: 2.1.2
+    RequiredApiVersion: 6.17.0
+    ReleaseDate: 2026-12-26
+    PackageUrl: https://github.com/Mike-Aniki/AnikiHelper/releases/download/v2.1.2/AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52_2_1_2.pext
+    Changelog:
+      - See the patch notes for Aniki Remake v4.1.1
