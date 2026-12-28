@@ -465,3 +465,9 @@ Packages:
     PackageUrl: https://github.com/Mike-Aniki/AnikiHelper/releases/download/v2.1.4/AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52_2_1_4.pext
     Changelog:
       - See the patch notes for Aniki Remake v4.1.4
+  - Version: 2.1.5
+    RequiredApiVersion: 6.17.0
+    ReleaseDate: 2026-12-28
+    PackageUrl: https://github.com/Mike-Aniki/AnikiHelper/releases/download/v2.1.5/AnikiHelper_96a983a3-3f13-4dce-a474-4052b718bb52_2_1_5.pext
+    Changelog:
+      - See the patch notes for Aniki Remake v4.1.5
